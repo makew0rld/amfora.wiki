@@ -1,4 +1,3 @@
-# Welcome
 Welcome to the Amfora wiki, the official documentation for Amfora. 
 
 You can launch Amfora by just calling `amfora` or `amfora <url>` on the terminal. You might need to use `amfora.exe` on Windows. 
