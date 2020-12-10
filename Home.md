@@ -76,6 +76,8 @@ Note that you can view all these keybindings within amfora in the help menu whic
 |<kbd>Ctrl-B</kbd>						|View bookmarks									|
 |<kbd>Ctrl-D</kbd>						|Add, edit, or remove a bookmark for the current page				|
 |<kbd>Ctrl-S</kbd>						|Save the current page to your downloads					|
+|<kbd>Ctrl-A</kbd> | View subscriptions
+|<kbd>Ctrl-X</kbd> | Add or update a subscription |
 |<kbd>Ctrl-Q</kbd>, <kbd>q</kbd>				|Quit										|
 |<kbd>Ctrl-C</kbd>						|Hard quit, can be used in the middle of downloading or when a popup is open	|
 
