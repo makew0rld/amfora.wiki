@@ -1,4 +1,5 @@
 # Client Certificate Configuration
+
 Make sure that you've read the [configuration wiki page](Configuration) first.
 
 Amfora has basic support for client certificates with plans to eventually let users generate certificates within Amfora itself. At present, the client certificate needs to be created using `OpenSSL` and this can be done using the following command:
@@ -9,7 +10,7 @@ openssl req -new -subj "/CN=username" -x509 -newkey ec -pkeyopt ec_paramgen_curv
 
 Replace the word `username` with a username for the service the cert is being used for.
 
-The certificate and key file created can be renamed and moved to a location of your choice. You can only have one client certificate per domain. In order to specify your client certificate for a particular domain, you'll need to make additions to the `[auth]` section of your config file. The following is an example where a certificate and a key file are specified for `astrobotany.mozz.us`. The certificate and key file are located at `~/.local/share/amfora/` in this example. 
+The certificate and key file created can be renamed and moved to a location of your choice. You can only have one client certificate per domain, for now. In order to specify your client certificate for a particular domain, you'll need to make additions to the `[auth]` section of your config file. The following is an example where a certificate and a key file are specified for `astrobotany.mozz.us`. The certificate and key file are located at `~/.local/share/amfora/` in this example, but you can put them anywhere on your computer that Amfora can access.
 
 ```toml
 [auth]
