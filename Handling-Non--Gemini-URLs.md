@@ -1,5 +1,3 @@
-# Handling Non-Gemini URLs
-
 Make sure that you've read the [configuration wiki page](Configuration) first.
 
 Amfora allows you to set the command to be run when following links that are non-Gemini URLs. This is done by specifying the URL scheme and the command to be run in the `[url-handlers]` section of the config file. The following is an example:
