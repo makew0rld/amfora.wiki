@@ -1,0 +1,1 @@
+If you'd like to support Amfora development, you can sponsor me through [Ko-Fi](https://ko-fi.com/makeworld) or [Github Sponsors](https://github.com/sponsors/makeworld-the-better-one). Feel free to submit a PR as well! Thanks.
