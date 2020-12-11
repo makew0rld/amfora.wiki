@@ -1,5 +1,5 @@
 - [Home](./Home)
--  [Configuration](./Configuration)
+- [Configuration](./Configuration)
     - [Proxying](./Proxying)
     - [Handling Non-Gemini URLs)(./non-gemini-urls)
 
