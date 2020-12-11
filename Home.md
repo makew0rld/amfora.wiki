@@ -49,5 +49,3 @@ Note that you can view all these keybindings within amfora in the help menu whic
 |<kbd>Ctrl-X</kbd> | Add or update a subscription |
 |<kbd>Ctrl-Q</kbd>, <kbd>q</kbd>				|Quit										|
 |<kbd>Ctrl-C</kbd>						|Hard quit, can be used in the middle of downloading or when a popup is open	|
-
-
