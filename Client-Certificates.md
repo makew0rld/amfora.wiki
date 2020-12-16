@@ -1,6 +1,6 @@
 Make sure that you've read the [configuration wiki page](Configuration) first.
 
-Amfora has basic support for client certificates with plans to eventually let users generate certificates within Amfora itself. At present, the client certificate needs to be created using `OpenSSL` and this can be done using the following command:
+Amfora has basic support for client certificates with plans to eventually let users generate certificates within Amfora itself. At present, the client certificate needs to be created using OpenSSL and this can be done using the following command:
 
 ```sh
 openssl req -new -subj "/CN=username" -x509 -newkey ec -pkeyopt ec_paramgen_curve:prime256v1 -days 1825 -nodes -out cert.pem -keyout key.pem
