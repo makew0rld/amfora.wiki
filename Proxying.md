@@ -1,14 +1,25 @@
 Make sure that you've read the [configuration wiki page](Configuration) first.
 
-It is possible to set different proxies for different URL schemes in Amfora. These proxies need to be specified in the config file's `[proxies]` section in the following manner:
+Proxies are Gemini servers that allow you to request a different URL scheme, but return back data using the Gemini protocol. For example, a [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) proxy would allow you to request a `gopher://` URL, but would maybe return back gemtext.
+
+In Amfora you can specify these proxies so that certain types of URLs will not require opening another application.
+
+## Config
 
 ```toml
-https = "example.com:1966"
-http = "example.com:1966"
-gopher = "example.com:1967"
+[proxies]
+# Allows setting a Gemini proxy for different schemes.
+# The settings are similar to the url-handlers section above.
+# E.g. to open a gopher page by connecting to a Gemini proxy server:
+#   gopher = "example.com:123"
+#
+# Port 1965 is assumed if no port is specified.
+#
+# NOTE: These settings override any external handlers specified in
+# the url-handlers section.
+#
+# Note that HTTP and HTTPS are treated as separate protocols here.
 ```
-
-Port 1965 is assumed if no port is specified. HTTP and HTTPS are treated as separate protocols and thus you need to specify proxies for both separately.
 
 Note that Amfora also allows specifying external handlers for different URL schemes in the `[url-handlers]` section of the config file. More information regarding them can be found in the [Handling Other URL Schemes](Handling-Other-URL-Schemes). The proxy settings override these settings. 
 
