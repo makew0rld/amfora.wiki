@@ -1,8 +1,6 @@
-*(2020-12-18: This page is a work-in-progress, but will be completed soon!)*
-
 Amfora's subscriptions feature allows you to "subscribe" to different feeds and pages, and see when they update on the `about:subscriptions` page. For example, many gemlogs have an [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)) feed. With this feature, you can subscribe to that feed, and be aware of the latest posts.
 
-If you've ever used [CAPCOM](gemini://gemini.circumlunar.space/capcom/) or [Spacewalk](gemini://rawtext.club/~sloum/spacewalk.gmi), this is very similar, but instead it runs on your client!
+If you've ever used [CAPCOM](gemini://gemini.circumlunar.space/capcom/) or [Spacewalk](gemini://rawtext.club/~sloum/spacewalk.gmi), this is very similar, but works right inside Amfora!
 
 ## Types of Subscription
 
@@ -22,22 +20,71 @@ It might not always be obvious what's changed. It could be anything from a singl
 
 ### Which is better?
 
-todo
+In general, you should prefer subscribing to feeds where possible. For example, if a gemlog has a hompage and a feed, it's usually better to subscribe to the feed instead of the homepage itself.
 
-## How to subscribe
+This is because a feed file will contain lots of useful other data that Amfora can display, like the name of the feed, the name of the post, the name of the author, when it was posted, etc. With a page, all you get is a URL and an inaccurate update time.
 
-todo
+Page subscription is generally just used for specific pages that aren't part of a feed, or if a gemlog doesn't have a feed.
+
+## How to use it
+
+To subscribe to a feed, go to the URL of a valid feed. A popup should appear asking if you want to subscribe. To subscribe to a page, go to the page, and then press <kbd>Ctrl-X</kbd>. A popup asking whether you want to subscribe will appear. You can also revisit any already-subscribed feed or page, and when the popup appears you can choose to manually update that subscription.
+
+You can view your subscription feed by going to `about:subscriptions`, or pressing <kbd>Ctrl-A</kbd>. It's also linked on the new tab page.
 
 ## Managing Subscriptions
 
-todo
+At the top of the Subscriptions page there is a link to `about:manage-subscriptions`. This page has a list of URLs, and when navigating to a URL, you will be **unsubscribed**. This cannot be undone, but if you have the URL still you can go back to it and subscribe.
+
+## Updating
+
+Amfora will update your subscriptions on its own. It start updating every time it starts, making three requests at once in the background by default. It will also update 30 minutes after the last one completed, by default. This is all configurable, see the next section.
+
+## Configuration
+
+Make sure that you've read the [configuration wiki page](Configuration) first.
+
+```toml
+[subscriptions]
+# For tracking feeds and pages
+
+# Whether a pop-up appears when viewing a potential feed
+popup = true
+
+# How often to check for updates to subscriptions in the background, in seconds.
+# Set it to 0 to disable this feature. You can still update individual feeds
+# manually, or restart the browser.
+#
+# Note Amfora will check for updates on browser start no matter what this setting is.
+update_interval = 1800 # 30 mins
+
+# How many subscriptions can be checked at the same time when updating.
+# If you have many subscriptions you may want to increase this for faster
+# update times. Any value below 1 will be corrected to 1.
+workers = 3
+
+# The number of subscription updates displayed per page.
+entries_per_page = 20
+```
 
 ## A note on "Gemini Feeds"
 
-todo
+As I wrote in [this comment](https://github.com/makeworld-the-better-one/amfora/issues/61#issuecomment-734969425):
+
+The "gemini feed format" (`gemini://gemini.circumlunar.space/docs/companion/subscription.gmi`) will not be supported initially. It will likely be in a later release.
+
+> I plan on supporting it, but the UX of that is not super clean. To an unaware user, the difference between subscribing to the page vs subscribing to the page as a feed is not obvious. It might have to come in a future release, as I think the current features cover most use cases for now.
+
+- makeworld, on Mastodon
+
+> Right now when visiting a page or feed, you can press Ctrl-X and it will ask you if you want to track it. One solution would be to check if the page is a valid gemini feed when Ctrl-X is pressed. But then you need to ask the user whether they want to track it as a page, or a gemini feed, and that's sorta hard to explain.
+
+- makeworld, on IRC
 
 ## Technical Details
 
-The subscriptions data is all stored in `subscriptions.json`. On *nix systems this is usually in `~/.local/share/amfora/`, and on Windows it's in `%APPDATA%\amfora\`.
+If the original subscription URL redirects, that will be handled. Permanent redirects will change the URL, while temporary redirects will just be followed but not change the original URL. No matter the type of redirect, only up to 5 will be followed before stopping. See [#144](https://github.com/makeworld-the-better-one/amfora/issues/144) for details.
+
+All the data for this feature is stored in `subscriptions.json`. On Unix-based systems this is usually in `~/.local/share/amfora/`, and on Windows it's in `%APPDATA%\amfora\`.
 
 GitHub Issues: [#61](https://github.com/makeworld-the-better-one/amfora/issues/61), [#144](https://github.com/makeworld-the-better-one/amfora/issues/144)
