@@ -10,7 +10,7 @@ There are two types of things to subscribe to: feeds, and pages.
 
 [Feeds](https://en.wikipedia.org/wiki/Web_feed) are documents for computers to consume, that provide a list of "entries": posts, updates, whatever. When you subscribe to a feed, Amfora will download, save, and parse it, and then display the entries on the Subscriptions page. It will periodically check for updates and add them, while Amfora is open.
 
-Amfora can work with [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)), [RSS](https://en.wikipedia.org/wiki/RSS), and [JSON Feed](https://jsonfeed.org/) files. If you're an author and you want to set up a feed, I'd recommend an Atom feed as it's simple, modern, and widely accepted. You can use [gemfeed](https://tildegit.org/solderpunk/gemfeed) create one.
+Amfora can work with [Atom](https://en.wikipedia.org/wiki/Atom_(Web_standard)), [RSS](https://en.wikipedia.org/wiki/RSS), and [JSON Feed](https://jsonfeed.org/) files. If you're an author and you want to set up a feed, I'd recommend an Atom feed as it's simple, modern, and widely accepted. You can use [gemfeed](https://tildegit.org/solderpunk/gemfeed) to create one.
 
 ### Pages
 
@@ -22,19 +22,19 @@ It might not always be obvious what's changed. It could be anything from a singl
 
 In general, you should prefer subscribing to feeds where possible. For example, if a gemlog has a hompage and a feed, it's usually better to subscribe to the feed instead of the homepage itself.
 
-This is because a feed file will contain lots of useful other data that Amfora can display, like the name of the feed, the name of the post, the name of the author, when it was posted, etc. With a page, all you get is a URL and an inaccurate update time.
+This is because a feed file will contain lots of other useful data that Amfora can display, like the name of the feed, the name of the post, the name of the author, when it was posted, etc. With a page, all you get is a URL and an inaccurate update time.
 
 Page subscription is generally just used for specific pages that aren't part of a feed, or if a gemlog doesn't have a feed.
 
 ## How to use it
 
-To subscribe to a feed, go to the URL of a valid feed. A popup should appear asking if you want to subscribe. To subscribe to a page, go to the page, and then press <kbd>Ctrl-X</kbd>. A popup asking whether you want to subscribe will appear. You can also revisit any already-subscribed feed or page, and when the popup appears you can choose to manually update that subscription.
+To subscribe to a feed, go to the URL of a valid feed. A popup should appear asking if you want to subscribe. To subscribe to a page, go to the page, and then press <kbd>Ctrl-X</kbd>. A popup asking whether you want to subscribe will appear. You can also revisit any feed or page that you're already subscribed to, and when the popup appears you can choose to manually update that subscription.
 
 You can view your subscription feed by going to `about:subscriptions`, or pressing <kbd>Ctrl-A</kbd>. It's also linked on the new tab page.
 
 ## Managing Subscriptions
 
-At the top of the Subscriptions page there is a link to `about:manage-subscriptions`. This page has a list of URLs, and when navigating to a URL, you will be **unsubscribed**. This cannot be undone, but if you have the URL still you can go back to it and subscribe.
+At the top of the Subscriptions page there is a link to `about:manage-subscriptions`. This page has a list of URLs, and when navigating to a URL, you will be **unsubscribed**. This cannot be undone, but if you have the still have the URL you can go back to it and subscribe.
 
 ## Updating
 
