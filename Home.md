@@ -1,8 +1,14 @@
 Welcome to the Amfora wiki, the official documentation for Amfora. See [#124](https://github.com/makeworld-the-better-one/amfora/issues/124) for more info on the status of the wiki.
 
-You can launch Amfora by just calling `amfora` or `amfora <url>` on the terminal. You might need to use `amfora.exe` on Windows. 
+This wiki is available in two places:
+
+[gemini://makeworld.gq/amfora-wiki/](gemini://makeworld.gq/amfora-wiki/])
+
+https://github.com/makeworld-the-better-one/amfora/wiki
 
 ## Using the app
+
+You can launch Amfora by just calling `amfora` or `amfora <url>` on the terminal. You might need to use `amfora.exe` on Windows. 
 
 ### Link Navigation
 You can navigate between links in the following manners:
