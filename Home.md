@@ -2,7 +2,7 @@ Welcome to the Amfora wiki, the official documentation for Amfora. See [#124](ht
 
 This wiki is available in two places:
 
-[gemini://makeworld.gq/amfora-wiki/](gemini://makeworld.gq/amfora-wiki/])
+[gemini://makeworld.gq/amfora-wiki/](gemini://makeworld.gq/amfora-wiki/)
 
 https://github.com/makeworld-the-better-one/amfora/wiki
 
