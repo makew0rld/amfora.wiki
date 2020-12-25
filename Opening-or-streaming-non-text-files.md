@@ -2,6 +2,8 @@ The following page only applies to Amfora v1.8.0 and onward, which hasn't been r
 
 ---
 
+Make sure that you've read the [configuration wiki page](Configuration) first.
+
 By default, when clicking a non-text file, Amfora will present you with options to either Open or Download the file. If you choose Open, Amfora will download the file to a temporary folder, and then open it using your OS's default application for that file type.
 
 You can configure what applications Amfora uses if you want to override this behaviour. You can also configure whether streaming is used, which is explained more below.
