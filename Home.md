@@ -26,7 +26,8 @@ Note that you can view all these keybindings within amfora in the help menu whic
 | Key								| Action									|
 |:-------------------------------------------------------------:|:------------------------------------------------------------------------------|
 |<kbd>?</kbd>							|Bring up the help menu 							|
-|<kbd>Esc</kbd>							|Exit the help menu	 							|
+|<kbd>Enter</kbd>|Close this help page|
+|<kbd>Esc</kbd>							|Close this help page or any active modal popups	|
 |Arrow keys, <kbd>h</kbd>/<kbd>j</kbd>/<kbd>k</kbd>/<kbd>l</kbd>|Scroll and move the page 							|
 |<kbd>Pg Up</kbd>, <kbd>u</kbd>					|Go up a page in a document							|
 |<kbd>Pg Dn</kbd>, <kbd>d</kbd>					|Go down a page in a document							|
