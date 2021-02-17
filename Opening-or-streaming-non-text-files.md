@@ -1,7 +1,3 @@
-The following page only applies to Amfora v1.8.0 and onward, which hasn't been released yet. If you'd like to try this out early, you can follow the [From Source instructions](https://github.com/makeworld-the-better-one/amfora#from-source) on the README and install an in-progress version of Amfora.
-
----
-
 Make sure that you've read the [configuration wiki page](Configuration) first.
 
 By default, when clicking a non-text file, Amfora will present you with options to either Open or Download the file. If you choose Open, Amfora will download the file to a temporary folder, and then open it using your OS's default application for that file type.
