@@ -18,7 +18,9 @@ Amfora allows you to set the command to be run when following links that are non
 
 # This is a special key that defines the handler for all URL schemes for which
 # no handler is defined.
-other = 'off'
+# It uses the special value "default", which will try and use the default
+# application on your computer for opening this kind of URI.
+other = 'default'
 ```
 
 As mentioned above, the settings in this section are overridden by the ones in the `[proxies]` section. More information regarding this can be found in the [proxying wiki page](Proxying). 
