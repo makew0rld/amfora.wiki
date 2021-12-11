@@ -1,3 +1,7 @@
+**This feature is currently only available on the master branch.** It will be available in a published release in Amfora v1.10.0 and later.
+
+---
+
 By default Amfora will automatically
 attempt to highlight blocks of preformatted source code. This is accomplished by
 searching for a string at the start of the alt text; if the string corresponds
