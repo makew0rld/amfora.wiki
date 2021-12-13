@@ -79,7 +79,7 @@ From the default config file:
 
 You'll notice this config mentions "media type" or "mediatypes" a lot. A [media type](https://en.wikipedia.org/wiki/Media_type) is a type of identifier for file formats that are sent over the Internet. It's way for computers to know what kind of files are being sent. For example on your hard drive a file might end with `.jpg`, which tells you and the computer that it's a JPEG file. Over the Web and Gemini, that file would be sent along with a media type of `image/jpeg`, which tells the computer the same thing, that it's a JPEG file.
 
-You'll notice that media types have two parts, separated by a slash. These are called the *type* and *subtype*. In Amfora's config, you can configure applications to only open a specific media type, like `image/jpeg`, or a whole type, like `image`.
+You'll notice that media types have two parts, separated by a slash. These are called the *type* and *subtype*. In Amfora's config, you can configure applications to only open a specific subtype, like `image/jpeg`, or a whole type, like `image`.
 
 ## Streaming
 
