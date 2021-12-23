@@ -2,6 +2,8 @@
 
 ---
 
+Make sure that you've read the [configuration wiki page](Configuration) first.
+
 By default Amfora will automatically
 attempt to highlight blocks of preformatted source code. This is accomplished by
 searching for a string at the start of the alt text; if the string corresponds
