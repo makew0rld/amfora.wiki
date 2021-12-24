@@ -14,7 +14,7 @@ You can launch Amfora by just calling `amfora` or `amfora <url>` on the terminal
 You can navigate between links in the following manners:
 - Start link highlighting by pressing <kbd>Enter</kbd> or <kbd>Tab</kbd>. Now you can use <kbd>Tab</kbd> and <kbd>Shift-Tab</kbd> to move to the next or previous link and then use <kbd>Enter</kbd> to visit the highlighted link. You can alternatively press <kbd>Ctrl-T</kbd> to open the highlighted link in a new tab.
 - Use the number keys to quickly access links 1-10 in a page.
-- Press <kbd>Spacebar</kbd> to open the bottom bar and then enter a number corresponding to a link on the page and press <kbd>Enter</kbd> to visit the link. Alternatively, type `new:N` where N corresponds to a link on the page to open the link in a new tab.
+- Press <kbd>Spacebar</kbd> to open the bottom bar and then enter a number corresponding to a link on the page and press <kbd>Enter</kbd> to visit the link. Alternatively, type `new:N` where N corresponds to a link number on the page to open the link in a new tab.
 
 ## Configuration
 Check the [configuration wiki page](Configuration) for more information on how to configure Amfora to your liking. 
