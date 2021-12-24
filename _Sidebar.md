@@ -7,4 +7,5 @@
 - [Bookmarks](./Bookmarks)
 - [Client Certificates](./Client-Certificates)
 - [Subscriptions](./Subscriptions)
+- [Caching](./Caching)
 
