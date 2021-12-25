@@ -2,7 +2,9 @@ Amfora caches documents (aka "pages") it loads, to reduce latency: if you're nav
 
 ## What kinds of pages are cached?
 
-- All text pages loaded over the network are cached, unless a client cert was sent with the request
+- All text pages loaded over the network are cached
+  - Unless a client cert was sent with the request: client certs means some sort of application is being used, which is often dynamic
+  - Unless the request was due to a redirect: redirects are often used for changing content that shouldn't be cached, like redirecting to the same page when clicking a "button"
 - Gemini pages loaded from a proxy are cached
 - `about:` pages are not cached, although sometimes they're static and in-memory anyway, like `about:version`
 - `file://` pages are not cached
