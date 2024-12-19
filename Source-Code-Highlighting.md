@@ -1,7 +1,3 @@
-**This feature is currently only available on the master branch.** It will be available in a published release in Amfora v1.10.0 and later.
-
----
-
 Make sure that you've read the [configuration wiki page](Configuration) first.
 
 By default Amfora will automatically
