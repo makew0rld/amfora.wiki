@@ -21,4 +21,4 @@ Check the [configuration wiki page](Configuration) for more information on how t
 
 
 ## Keybindings
-Note that you can view all these keybindings within Amfora in the help menu, which can be brought up using <kbd>h</kbd> and exited with <kbd>Esc</kbd>. The keybindings in the help will update if you change your keybindings in the config.
+Note that you can view all these keybindings within Amfora in the help menu, which can be brought up using <kbd>?</kbd> and exited with <kbd>Esc</kbd>. The keybindings in the help will update if you change your keybindings in the config.
