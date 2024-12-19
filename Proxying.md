@@ -28,3 +28,7 @@ The following are some of the X-to-Gemini proxies that exist. Feel free to make 
 
 - [Duckling](https://github.com/LukeEmmet/duckling-proxy): A HTTP/HTTPS to Gemini proxy
 - [Agena](https://tildegit.org/solderpunk/agena): A Gopher to Gemini proxy
+
+## Proxying network traffic with SOCKS5
+
+Amfora also supports regular old proxying also. You can configure Amfora to use a SOCKS5 proxy by setting the env var `AMFORA_SOCKS5` equal to the proxy host. Proxy auth is not supported.
